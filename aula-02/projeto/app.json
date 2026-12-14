@@ -1,0 +1,9 @@
+{
+  "expo": {
+    "name": "Avisos do Campus",
+    "slug": "avisos-campus",
+    "version": "1.0.0",
+    "orientation": "default",
+    "userInterfaceStyle": "light"
+  }
+}
