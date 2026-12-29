@@ -7,10 +7,10 @@ Compilar e instalar o Avisos do Campus em um Android, perguntar antes de descart
 | Arquivo | O que é |
 |---|---|
 | [Projeto pronto](projeto) | O app no fim da aula, em Expo e TypeScript |
-| [Etapas](exemplos) | Os arquivos que mudam em cada passo e o desafio resolvido |
+| [Etapas](exemplos) | Os arquivos que mudam em cada passo |
 | [Slides](apresentacao.pdf) | Apresentação da aula, em PDF |
 
-## Executar no Expo Go
+## Executar o app
 
 É preciso ter o Node.js 22 ou mais novo.
 
@@ -53,4 +53,3 @@ O ponto de partida é o projeto da aula 5. Copie os arquivos da etapa por cima d
 | `exemplos/2-botao-voltar` | o app pergunta antes de descartar um aviso escrito |
 | `exemplos/3-pedir-localizacao` | o botão pede a permissão e preenche o local. Execute `npm install` |
 | `exemplos/4-tratar-recusa` | recado para permissão negada, bloqueada e falha |
-| `exemplos/desafio-resolvido` | o botão voltar limpa a busca antes de sair do app |
