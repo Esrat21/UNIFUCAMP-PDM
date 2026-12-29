@@ -6,12 +6,12 @@ O aviso ganha um recado de voz, e o app, um vídeo de ajuda com legenda.
 
 | Arquivo | O que é |
 |---|---|
-| [projeto](projeto) | O app no fim da aula, em Expo e TypeScript |
-| [projeto/componentes/CampoVoz.tsx](projeto/componentes/CampoVoz.tsx) | Gravar, com permissão e limite de 60 segundos |
-| [projeto/componentes/TocadorDeVoz.tsx](projeto/componentes/TocadorDeVoz.tsx) | Ouvir, pausar e voltar ao começo |
-| [projeto/app/ajuda.tsx](projeto/app/ajuda.tsx) | O vídeo com legenda |
-| [exemplos](exemplos) | Os arquivos que mudam em cada passo e o desafio resolvido |
-| [apresentacao.pdf](apresentacao.pdf) | Slides da aula |
+| [Projeto pronto](projeto) | O app no fim da aula, em Expo e TypeScript |
+| [Etapas](exemplos) | Os arquivos que mudam em cada passo |
+| [Código da gravação](projeto/componentes/CampoVoz.tsx) | Gravar, com permissão e limite de 60 segundos |
+| [Código do tocador](projeto/componentes/TocadorDeVoz.tsx) | Ouvir, pausar e voltar ao começo |
+| [Tela de ajuda](projeto/app/ajuda.tsx) | O vídeo com legenda |
+| [Slides](apresentacao.pdf) | Apresentação da aula, em PDF |
 
 ## Executar o app
 
@@ -50,7 +50,6 @@ O ponto de partida é o projeto da aula 13. Copie o conteúdo da pasta por cima 
 | `exemplos/3-guardar` | o recado fica guardado, toca no aviso e sai quando ele é apagado |
 | `exemplos/4-video` | a tela Como usar, com o vídeo |
 | `exemplos/5-legenda` | a legenda no tempo certo; é o app do fim da aula |
-| `exemplos/desafio-resolvido` | não dá para publicar nem sair no meio da gravação sem perceber |
 
 As bibliotecas entram em dois momentos:
 

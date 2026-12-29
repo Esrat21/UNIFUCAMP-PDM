@@ -8,10 +8,9 @@ As imagens são desenhadas a partir do código do app.
 
 | Arquivo | O que é |
 |---|---|
-| [Laboratório](laboratorio) | Memória, disco e JSON no terminal, sem celular e sem instalar pacotes |
 | [Projeto pronto](projeto) | O app no fim da aula, em Expo e TypeScript |
-| [Etapas](exemplos) | Os arquivos que mudam em cada passo e o desafio resolvido |
-| [Modelo da proposta](modelo_proposta.md) | Uma página para o grupo preencher: problema, telas e dados |
+| [Etapas](exemplos) | Os arquivos que mudam em cada passo |
+| [Laboratório](laboratorio) | Memória, disco e JSON no terminal, sem celular e sem instalar pacotes |
 | [Slides](apresentacao.pdf) | Apresentação da aula, em PDF |
 
 ## Laboratório
@@ -28,7 +27,6 @@ node contador.mjs
 | `contador.mjs` | um número na memória e outro no disco. Execute três vezes |
 | `json.mjs` | o que muda quando um valor vira texto e volta |
 | `leitura.mjs` | exercício: seis textos que podem vir do disco. Complete a função `ler` |
-| `leitura-resolvida.mjs` | uma solução |
 
 ## Executar o app
 
@@ -53,4 +51,3 @@ O ponto de partida é o projeto da aula 8. Copie os arquivos da etapa por cima d
 | `exemplos/1-guardar` | a marca de lido volta depois de fechar. Execute `npm install` |
 | `exemplos/2-ler-com-cuidado` | texto quebrado ou antigo não atrapalha, e o app avisa se não gravar |
 | `exemplos/3-carregando` | a lista só aparece depois de lida |
-| `exemplos/desafio-resolvido` | o aviso escrito pela metade também é guardado |

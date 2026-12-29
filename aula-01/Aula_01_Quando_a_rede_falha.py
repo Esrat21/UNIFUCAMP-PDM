@@ -56,7 +56,7 @@ def mostrar(*telas, legendas=()):
     fig.tight_layout(pad=.3, w_pad=1.5)
     plt.show()
 
-# 1. A rede e o servidor
+# Parte 1: a rede e o servidor
 
 class SemConexao(Exception):
     """O pedido saiu, mas nenhuma resposta voltou."""
@@ -87,7 +87,7 @@ servidor.avisos = [('Aula de PDM', 'Terça-feira, 19h, sala 204'),
 
 rede.chamar(servidor.listar_avisos)
 
-# 2. Um aplicativo que não guarda nada
+# Parte 2: um aplicativo que não guarda nada
 
 class AppSemCopia:
     def __init__(self, rede, servidor):
@@ -116,7 +116,7 @@ rede.ligada = False
 app.atualizar()
 mostrar(app)
 
-# 3. Guardar uma cópia
+# Parte 3: guardar uma cópia
 
 class AppComCopia:
     def __init__(self, rede, servidor, armazenamento):
@@ -159,7 +159,7 @@ rede.ligada = True
 app.atualizar('terça, 18h59')
 mostrar(antes, elevador, app, legendas=('segunda, 18h40', 'terça, sem sinal', 'terça, sinal de volta'))
 
-# 4. Carregando, vazio e erro
+# Parte 4: carregando, vazio e erro
 
 def tela_de_avisos(situacao, avisos=()):
     if situacao == 'carregando':
@@ -175,7 +175,7 @@ def tela_de_avisos(situacao, avisos=()):
 mostrar(tela_de_avisos('carregando'), tela_de_avisos('pronto'), tela_de_avisos('erro'),
         tela_de_avisos('pronto', servidor.avisos), legendas=('carregando', 'vazio', 'erro', 'com avisos'))
 
-# 5. O sistema encerrou o aplicativo
+# Parte 5: o sistema encerrou o aplicativo
 
 class Pedido:
     """Tela de pedido. salvar_ao_sair decide se o texto vai para o armazenamento."""
@@ -205,7 +205,7 @@ for salvar in (False, True):
 
 mostrar(*resultados, legendas=('não salvou ao sair', 'salvou ao sair'))
 
-# 6. Salvo, na fila e recebido
+# Parte 6: salvo, na fila e recebido
 
 class Secretaria:
     def __init__(self):
@@ -250,7 +250,7 @@ app.tentar()
 mostrar(sem_sinal, app, legendas=('sem sinal', 'sinal de volta'))
 print('A secretaria recebeu:', secretaria.recebidos)
 
-# 7. E se só a resposta se perder?
+# Parte 7: e se só a resposta se perder?
 
 class RedeRuim(Rede):
     """Entrega o pedido, mas perde a primeira resposta."""
@@ -293,7 +293,7 @@ app.tentar()
 print('O app mostra:', app.faixa[0])
 print('A secretaria recebeu:', secretaria.recebidos)
 
-# 8. Esconder o botão não protege
+# Parte 8: esconder o botão não protege
 
 def publicar_sem_conferir(pessoa, aviso):
     return 201, f'publicado: {aviso}'
@@ -326,6 +326,8 @@ app = AppComErro(rede, servidor, dict(celular))
 app.atualizar('quarta, 8h')
 mostrar(app)
 
+# Exercício 3: Uma regra nova
+
 def recentes(avisos, limite=30):
     # avisos é uma lista de pares (título, idade em dias)
     return avisos  # mude esta linha
@@ -334,88 +336,14 @@ def recentes(avisos, limite=30):
 exemplo = [('Mudança de sala', 0), ('Calendário', 30), ('Aviso antigo', 45)]
 recentes(exemplo)  # o esperado é ficar com os dois primeiros
 
+# Exercício 4: Permissão negada
+
 def tela_do_anexo(permitiu):
     return {'titulo': 'Anexo', 'cartoes': [('Escreva aqui', 'Escreva aqui')], 'botao': '...'}
 
 
 mostrar(tela_do_anexo(True), tela_do_anexo(False), legendas=('permitiu', 'negou'))
 
-# Gabarito
-
-#@title Resposta do exercício 2
-class AppCorrigido(AppComCopia):
-    def atualizar(self, agora):
-        try:
-            self.avisos = self.rede.chamar(self.servidor.listar_avisos)
-            self.faixa = ('Atualizado agora', 'certo')
-        except SemConexao:
-            self.faixa = (f"Sem internet. Lista de {self.armazenamento['hora']}.", 'alerta')
-
-
-rede.ligada = False
-app = AppCorrigido(rede, servidor, dict(celular))
-app.atualizar('quarta, 8h')
-mostrar(app)
-
-#@title Resposta do exercício 3
-def recentes(avisos, limite=30):
-    return [(titulo, dias) for titulo, dias in avisos if dias <= limite]
-
-
-print(recentes(exemplo))
-print('É uma regra da lógica: não depende de como a tela é desenhada nem de onde o dado veio.')
-
-#@title Resposta do exercício 4
-def tela_do_anexo(permitiu):
-    if permitiu:
-        return {'titulo': 'Anexo', 'cartoes': [('Fotografe o documento', 'A foto aparece aqui antes do envio')],
-                'botao': 'Tirar foto'}
-    return {'titulo': 'Anexo', 'faixa': ('Sem acesso à câmera. Você ainda pode anexar um arquivo.', 'alerta'),
-            'botao': 'Escolher um arquivo'}
-
-
-mostrar(tela_do_anexo(True), tela_do_anexo(False), legendas=('permitiu', 'negou'))
-
-#@title Uma resposta para o desafio
-class AppCompleto:
-    def __init__(self, rede, servidor, secretaria, armazenamento):
-        self.rede, self.servidor, self.secretaria = rede, servidor, secretaria
-        self.dados = armazenamento
-        self.dados.setdefault('avisos', []), self.dados.setdefault('fila', [])
-        self.sincronizar()
-
-    def pedir(self, numero, texto):
-        self.dados['fila'].append((numero, texto))
-        self.sincronizar()
-
-    def sincronizar(self):
-        try:
-            while self.dados['fila']:
-                self.rede.chamar(self.secretaria.receber, self.dados['fila'][0])
-                self.dados['fila'].pop(0)
-            self.dados['avisos'] = self.rede.chamar(self.servidor.listar_avisos)
-            self.faixa = ('Tudo atualizado', 'certo')
-        except SemConexao:
-            self.faixa = (f"Sem internet. Pedidos na fila: {len(self.dados['fila'])}.", 'alerta')
-
-    def tela(self):
-        return {'titulo': 'Avisos', 'faixa': self.faixa, 'cartoes': self.dados['avisos'], 'botao': 'Atualizar'}
-
-
-aparelho = {'avisos': [('Aula de PDM', 'Terça-feira, 19h, sala 204')]}
-secretaria = SecretariaCuidadosa()
-rede.ligada = False
-app = AppCompleto(rede, servidor, secretaria, aparelho)
-app.pedir(18, 'Declaração de matrícula')
-primeira = app.tela()
-
-del app  # o sistema encerrou o aplicativo
-app = AppCompleto(rede, servidor, secretaria, aparelho)
-segunda = app.tela()
-
-rede.ligada = True
-app.sincronizar()
-mostrar(primeira, segunda, app, legendas=('sem sinal', 'aberto de novo', 'sinal de volta'))
-print('A secretaria recebeu:', secretaria.recebidos)
+# Desafio para entregar
 
 # O que levar deste caderno

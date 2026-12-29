@@ -6,11 +6,11 @@ O mural passa a ser o mesmo em todos os celulares, e continua funcionando quando
 
 | Arquivo | O que é |
 |---|---|
-| [laboratorio](laboratorio) | Programa para conversar com o servidor pelo terminal |
-| [projeto](projeto) | O app no fim da aula, em Expo e TypeScript |
-| [projeto/servidor](projeto/servidor) | O servidor da aula, em um arquivo, sem pacotes |
-| [exemplos](exemplos) | Os arquivos que mudam em cada passo e o desafio resolvido |
-| [apresentacao.pdf](apresentacao.pdf) | Slides da aula |
+| [Projeto pronto](projeto) | O app no fim da aula, em Expo e TypeScript |
+| [Etapas](exemplos) | Os arquivos que mudam em cada passo |
+| [Laboratório](laboratorio) | Programa para conversar com o servidor pelo terminal |
+| [Servidor](projeto/servidor) | O servidor da aula, em um arquivo, sem pacotes |
+| [Slides](apresentacao.pdf) | Apresentação da aula, em PDF |
 
 ## Ligar o servidor
 
@@ -77,7 +77,6 @@ O ponto de partida é o projeto da aula 11. Copie o conteúdo da pasta por cima 
 | `exemplos/2-erros` | um recado para cada tipo de falha, com tempo limite |
 | `exemplos/3-fila` | publicar sem conexão e enviar depois |
 | `exemplos/4-apagar-e-conexao` | apagar sem conexão e envio sozinho quando a rede volta; é o app do fim da aula |
-| `exemplos/desafio-resolvido` | quantidade de mudanças na fila, botão Tentar agora e limite de tamanho no formulário |
 
 No passo 4, instale a biblioteca que avisa sobre a conexão:
 

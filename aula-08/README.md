@@ -9,11 +9,11 @@ As imagens são desenhadas a partir do código do app.
 | Arquivo | O que é |
 |---|---|
 | [Projeto pronto](projeto) | O app no fim da aula, em Expo e TypeScript |
-| [Etapas](exemplos) | Os arquivos que mudam em cada passo e o desafio resolvido |
-| [Lista de diferenças](lista-de-diferencas.md) | Tabela para preencher em dupla |
+| [Etapas](exemplos) | Os arquivos que mudam em cada passo |
+| [Lista de diferenças](materiais/lista_de_diferencas.md) | Tabela para preencher em dupla |
 | [Slides](apresentacao.pdf) | Apresentação da aula, em PDF |
 
-## Executar
+## Executar o app
 
 É preciso ter o Node.js 22 ou mais novo.
 
@@ -50,4 +50,3 @@ O ponto de partida é o projeto da aula 7. Copie os arquivos da etapa por cima d
 | `exemplos/2-teclado` | dá para publicar com o teclado aberto |
 | `exemplos/3-sombra` | cartão com sombra nos dois sistemas |
 | `exemplos/4-modal` | no iPhone, Novo aviso é uma folha com Cancelar |
-| `exemplos/desafio-resolvido` | no iPhone, a pergunta de descartar vem na folha de ações |

@@ -2,12 +2,16 @@
 
 Você recebe um app que funciona e está cheio de falhas. A tarefa é achar cada uma, com prova, consertar e testar de novo.
 
+<img src="imagens/entrar.png" width="240" alt="Tela de entrada do app Recados da Secretaria"> <img src="imagens/recados.png" width="240" alt="Lista de recados de uma estudante">
+
 **O combinado:** teste só este app, no servidor ligado no seu computador. Invadir dispositivo alheio para obter ou destruir dados sem autorização é crime. Não use uma senha sua nos testes, e desligue o servidor quando terminar.
 
 | Arquivo | O que é |
 |---|---|
-| [projeto-com-falhas](projeto-com-falhas) | O app Recados da Secretaria e o servidor, do jeito que você recebe |
-| [laboratorio](laboratorio) | A ficha da caça e os programas de terminal |
+| [App com falhas](projeto-com-falhas) | O app Recados da Secretaria e o servidor, do jeito que você recebe |
+| [Laboratório](laboratorio) | Os programas de terminal, que só falam com o seu computador |
+| [Ficha da caça](materiais/ficha_da_caca.md) | Para anotar cada falha, com a prova |
+| [Slides](apresentacao.pdf) | Apresentação da aula, em PDF |
 
 ## Ligar o servidor
 
@@ -43,7 +47,3 @@ npx expo start
 ```
 
 O app abre no celular ou no emulador. No navegador ele não funciona: o servidor não aceita pedidos vindos de uma página.
-
-## Depois da aula
-
-Os slides, as respostas, o app consertado e os testes dos consertos entram nesta pasta.

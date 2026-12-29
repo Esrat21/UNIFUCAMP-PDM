@@ -6,10 +6,9 @@ O que acontece entre o toque na tela e a resposta, e o que um aplicativo precisa
 
 | Arquivo | O que é |
 |---|---|
-| [Caderno da aula](Aula_01_Quando_a_rede_falha.ipynb) | Simulação para ligar e desligar a rede, com exercícios e gabarito. Abre no Google Colab |
+| [Caderno da aula](Aula_01_Quando_a_rede_falha.ipynb) | Código, exercícios e desafio, com uma rede que você liga e desliga. Abre no Google Colab |
+| [Código em arquivo único](Aula_01_Quando_a_rede_falha.py) | O mesmo código do caderno, para ler ou executar no terminal |
 | [Slides](apresentacao.pdf) | Apresentação da aula, em PDF |
-| [Código em arquivo único](Aula_01_Quando_a_rede_falha.py) | O mesmo código do caderno, para ler ou executar fora dele |
-| [requirements.txt](requirements.txt) | O que instalar para executar no computador |
 
 ## Executar no seu computador
 

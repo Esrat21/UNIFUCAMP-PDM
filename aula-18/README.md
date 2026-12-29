@@ -2,10 +2,13 @@
 
 Dia de mostrar o app do grupo em um aparelho e responder sobre o código.
 
+<img src="imagens/tela-estreita.png" width="240" alt="Tela do app em um aparelho estreito"> <img src="imagens/modo-aviao.png" width="240" alt="O app no modo avião">
+
 | Arquivo | O que é |
 |---|---|
-| [materiais/checklist_da_vespera.md](materiais/checklist_da_vespera.md) | O que conferir um dia antes, e o que fazer se algo falhar |
-| [apresentacao.pdf](apresentacao.pdf) | Como a aula vai funcionar |
+| [Slides](apresentacao.pdf) | Apresentação da aula, em PDF |
+
+O que entregar está no enunciado do trabalho, que você recebeu do professor.
 
 ## Doze minutos por grupo
 
@@ -27,9 +30,3 @@ Teste em você:
 - O que o app mostra quando não há conexão?
 - O que acontece quando alguém nega a permissão?
 - Onde fica guardada a foto, ou o áudio?
-
-## O que entregar
-
-A lista completa está no enunciado do trabalho. O modelo do relatório de defeitos está na pasta `materiais` da aula 17.
-
-O projeto de referência continua sendo o da aula 17. Não há app novo nesta aula.

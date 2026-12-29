@@ -7,10 +7,10 @@ O mural passa a mostrar uma lista de avisos, com busca e contagem, e ganha um fo
 | Arquivo | O que é |
 |---|---|
 | [Projeto pronto](projeto) | O app no fim da aula, em Expo e TypeScript |
-| [Etapas](exemplos) | O `App.tsx` de cada passo e o desafio resolvido |
+| [Etapas](exemplos) | O `App.tsx` de cada passo |
 | [Slides](apresentacao.pdf) | Apresentação da aula, em PDF |
 
-## Executar o projeto
+## Executar o app
 
 É preciso ter o Node.js 22 ou mais novo.
 
@@ -37,7 +37,6 @@ Copie o `App.tsx` da etapa por cima do `App.tsx` do seu projeto e salve. O ponto
 | `exemplos/5-formulario` | o formulário aberto, com três campos |
 | `exemplos/6-publicar` | o aviso novo no alto da lista e os campos limpos |
 | `exemplos/7-validacao` | as mensagens de erro junto de cada campo |
-| `exemplos/desafio-resolvido` | só os novos, marcar todos, limite no título e busca sem acento |
 
 ## Conferir os tipos
 

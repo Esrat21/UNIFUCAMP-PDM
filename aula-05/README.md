@@ -7,10 +7,10 @@ Gerar o projeto Android do Avisos do Campus, aprender a ler os arquivos dele e f
 | Arquivo | O que é |
 |---|---|
 | [Projeto pronto](projeto) | O app no fim da aula, em Expo e TypeScript |
-| [Etapas](exemplos) | Os arquivos que mudam em cada passo e o desafio resolvido |
+| [Etapas](exemplos) | Os arquivos que mudam em cada passo |
 | [Slides](apresentacao.pdf) | Apresentação da aula, em PDF |
 
-## Executar
+## Executar o app
 
 É preciso ter o Node.js 22 ou mais novo.
 
@@ -53,7 +53,6 @@ O ponto de partida é o projeto da aula 4. Copie os arquivos da etapa por cima d
 | `exemplos/3-permissao` | a câmera declarada no manifesto |
 | `exemplos/4-ouvir-o-app` | a tela Ciclo de vida anota enquanto está aberta |
 | `exemplos/5-anotar-sempre` | as anotações continuam em qualquer tela |
-| `exemplos/desafio-resolvido` | contagem de saídas, tempo fora, versão 1.1.0 e ícone sem corte |
 
 ## Antes da próxima aula
 
