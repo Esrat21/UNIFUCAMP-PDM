@@ -2,5 +2,3 @@ node_modules/
 .expo/
 dist/
 /laboratorio/
-.ipynb_checkpoints/
-__pycache__/
