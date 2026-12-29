@@ -24,6 +24,17 @@ npx expo start
 
 Leia o QR code com o Expo Go ou tecle `w` para abrir no navegador.
 
+## Abrir no navegador o projeto que você criou
+
+Na pasta do seu projeto, instale o suporte web uma única vez:
+
+```bash
+npx expo install react-dom react-native-web @expo/metro-runtime
+npx expo start --web
+```
+
+A pasta `projeto` já vem com ele.
+
 ## Voltar a uma etapa
 
 Copie o `App.tsx` da etapa por cima do `App.tsx` do seu projeto e salve.
