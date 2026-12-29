@@ -6,10 +6,10 @@ Guardar os avisos em um banco SQLite dentro do celular, com busca, filtro e uma 
 
 | Arquivo | O que é |
 |---|---|
-| [laboratorio](laboratorio) | Consultas SQL no computador, sem app e sem instalar pacotes |
-| [projeto](projeto) | O app no fim da aula, em Expo e TypeScript |
-| [exemplos](exemplos) | Os arquivos que mudam em cada passo e o desafio resolvido |
-| [apresentacao.pdf](apresentacao.pdf) | Slides da aula |
+| [Projeto pronto](projeto) | O app no fim da aula, em Expo e TypeScript |
+| [Etapas](exemplos) | Os arquivos que mudam em cada passo |
+| [Laboratório](laboratorio) | Consultas SQL no computador, sem app e sem instalar pacotes |
+| [Slides](apresentacao.pdf) | Apresentação da aula, em PDF |
 
 ## Treinar SQL no computador
 
@@ -60,7 +60,6 @@ O ponto de partida é o projeto da aula 9. Copie o conteúdo da pasta por cima d
 | `exemplos/3-apagar` | apagar um aviso, com pergunta antes |
 | `exemplos/4-categoria` | versão 2 do banco, com categoria |
 | `exemplos/5-filtro-e-busca` | busca e filtro feitos pelo banco; é o app do fim da aula |
-| `exemplos/desafio-resolvido` | filtro por categoria |
 
 No passo 1, apague também `app/ciclo.tsx` e `dados/CicloContexto.tsx`, que eram da aula 5.
 
