@@ -6,10 +6,10 @@ O aviso ganha uma foto, tirada na hora ou escolhida da galeria. Ela é reduzida,
 
 | Arquivo | O que é |
 |---|---|
-| [projeto](projeto) | O app no fim da aula, em Expo e TypeScript |
-| [projeto/dados/fotos.ts](projeto/dados/fotos.ts) | Fotografar, reduzir, guardar e apagar |
-| [exemplos](exemplos) | Os arquivos que mudam em cada passo e o desafio resolvido |
-| [apresentacao.pdf](apresentacao.pdf) | Slides da aula |
+| [Projeto pronto](projeto) | O app no fim da aula, em Expo e TypeScript |
+| [Etapas](exemplos) | Os arquivos que mudam em cada passo |
+| [Código das fotos](projeto/dados/fotos.ts) | Fotografar, reduzir, guardar e apagar |
+| [Slides](apresentacao.pdf) | Apresentação da aula, em PDF |
 
 ## Executar o app
 
@@ -51,7 +51,6 @@ O ponto de partida é o projeto da aula 12. Copie o conteúdo da pasta por cima 
 | `exemplos/4-guardar` | a foto fica guardada e aparece no aviso; o terminal lista os arquivos |
 | `exemplos/5-apagar` | o arquivo sai junto com o aviso; é o app do fim da aula |
 | `exemplos/desafio-servidor` | só o servidor, que agora aceita fotos |
-| `exemplos/desafio-resolvido` | a foto vai para o servidor e chega aos outros celulares |
 
 As bibliotecas entram em dois momentos:
 
