@@ -6,7 +6,7 @@ Material das aulas de PDM da UNIFUCAMP. As aulas acompanham o mesmo aplicativo, 
 
 | Aula | O que se faz nela |
 |---|---|
-| [01: Fundamentos de programação móvel](aula-01) | descobrir por que o app mostrou a sala errada e simular o que acontece quando a rede falha |
+| [01: Fundamentos de programação móvel](aula-01) | descobrir por que o app mostrou a sala errada e mexer em um app que perde a rede |
 | [02: O primeiro app com React Native](aula-02) | montar a tela de avisos com componentes, props e estado |
 | [03: Listas e formulários](aula-03) | publicar, buscar e marcar avisos em uma lista com formulário |
 | [04: Navegação e organização](aula-04) | separar o app em telas, com navegação e pastas organizadas |
@@ -27,6 +27,4 @@ Material das aulas de PDM da UNIFUCAMP. As aulas acompanham o mesmo aplicativo, 
 | [19: Tendências, futuro e revisão](aula-19) | decidir o que vale levar de novidade para o app e revisar |
 | [20: Avaliação 2](aula-20) | ver o que cai das aulas 11 a 19 e como estudar |
 
-As aulas 01 e 02 têm um caderno, que abre no Google Colab.
-
-Da aula 02 à 14 e na 16, a pasta tem o projeto pronto em Expo e o código de cada etapa. Na 15 e na 17, a pasta tem o app preparado para a turma achar as falhas. As aulas de avaliação têm só uma página, com o que cai e como estudar.
+Da aula 01 à 09, da 11 à 14 e na 16, a pasta tem o projeto pronto em Expo e o código de cada etapa. Na 15 e na 17, a pasta tem o app preparado para a turma achar as falhas. As aulas de avaliação têm só uma página, com o que cai e como estudar.

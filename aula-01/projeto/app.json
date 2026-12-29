@@ -1,0 +1,9 @@
+{
+  "expo": {
+    "name": "Quando a rede falha",
+    "slug": "quando-a-rede-falha",
+    "version": "1.0.0",
+    "orientation": "default",
+    "userInterfaceStyle": "light"
+  }
+}
