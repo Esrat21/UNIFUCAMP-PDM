@@ -1,0 +1,9 @@
+{
+  "expo": {
+    "name": "Recados da Secretaria",
+    "slug": "recados-secretaria",
+    "version": "1.0.0",
+    "orientation": "default",
+    "userInterfaceStyle": "light"
+  }
+}
