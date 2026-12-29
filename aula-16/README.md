@@ -6,15 +6,15 @@ O Avisos do Campus deixa de pedir a localização, ganha uma tela que conta o qu
 
 | Arquivo | O que é |
 |---|---|
-| [modelo-mapa-de-dados.md](modelo-mapa-de-dados.md) | Uma página para o app do seu grupo, com um exemplo preenchido |
-| [projeto](projeto) | O app e o servidor no fim da aula |
-| [exemplos](exemplos) | Os arquivos que mudam em cada passo |
-| [laboratorio](laboratorio) | Um programa que confere o prazo de 30 dias |
-| [apresentacao.pdf](apresentacao.pdf) | Slides da aula |
+| [Projeto pronto](projeto) | O app e o servidor no fim da aula |
+| [Etapas](exemplos) | Os arquivos que mudam em cada passo |
+| [Laboratório](laboratorio) | Um programa que confere o prazo de 30 dias |
+| [Modelo do mapa de dados](materiais/modelo_mapa_de_dados.md) | Uma página para o app do seu grupo, com um exemplo preenchido |
+| [Slides](apresentacao.pdf) | Apresentação da aula, em PDF |
 
 O material explica o que a Lei Geral de Proteção de Dados diz e como isso vira código. É orientação de aula, e não parecer jurídico.
 
-## Executar o projeto
+## Executar o app
 
 É preciso ter o Node.js 22 ou mais novo. Em um terminal, ligue o servidor:
 
@@ -35,17 +35,16 @@ npx expo start
 
 O app abre no celular ou no emulador. No navegador ele não funciona, por causa do banco SQLite.
 
-## Passo a passo
+## Voltar a uma etapa
 
 O ponto de partida é o projeto da aula 14. Cada pasta tem só os arquivos que mudam. Copie uma por cima da outra, na ordem.
 
-| Passo | O que muda |
+| Pasta | O que muda |
 |---|---|
-| [1-coleta-minima](exemplos/1-coleta-minima) | Sai a localização |
-| [2-meus-dados](exemplos/2-meus-dados) | Coluna `meu` no banco e a tela Meus dados |
-| [3-apagar](exemplos/3-apagar) | O botão que apaga no aparelho e avisa o servidor |
-| [4-validade](exemplos/4-validade) | O servidor apaga avisos com mais de 30 dias |
-| [desafio-resolvido](exemplos/desafio-resolvido) | Levar uma cópia. Tente antes de abrir |
+| `exemplos/1-coleta-minima` | Sai a localização |
+| `exemplos/2-meus-dados` | Coluna `meu` no banco e a tela Meus dados |
+| `exemplos/3-apagar` | O botão que apaga no aparelho e avisa o servidor |
+| `exemplos/4-validade` | O servidor apaga avisos com mais de 30 dias |
 
 No passo 1, copiar não basta. Execute `npm uninstall expo-location` e apague o arquivo `dados/localizacao.ts`.
 
