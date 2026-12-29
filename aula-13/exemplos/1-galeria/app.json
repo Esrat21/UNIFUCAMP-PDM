@@ -1,0 +1,41 @@
+{
+  "expo": {
+    "name": "Avisos do Campus",
+    "slug": "avisos-campus",
+    "scheme": "avisoscampus",
+    "version": "1.0.0",
+    "orientation": "default",
+    "userInterfaceStyle": "light",
+    "icon": "./assets/icone.png",
+    "android": {
+      "package": "com.exemplo.avisoscampus",
+      "versionCode": 1,
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/icone-frente.png",
+        "backgroundColor": "#146754"
+      }
+    },
+    "plugins": [
+      "expo-router",
+      "expo-sqlite",
+      [
+        "expo-location",
+        {
+          "locationWhenInUsePermission": "O app usa sua localização para preencher o local do aviso que você está escrevendo."
+        }
+      ],
+      [
+        "expo-image-picker",
+        {
+          "cameraPermission": "O app usa a câmera para você fotografar o que está avisando.",
+          "photosPermission": false,
+          "microphonePermission": false
+        }
+      ]
+    ],
+    "ios": {
+      "bundleIdentifier": "com.exemplo.avisoscampus",
+      "buildNumber": "1"
+    }
+  }
+}

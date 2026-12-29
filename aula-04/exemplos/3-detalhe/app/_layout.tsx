@@ -1,0 +1,22 @@
+import { Stack } from 'expo-router'
+import { StatusBar } from 'expo-status-bar'
+import { cores } from '../estilos/cores'
+
+// Esta é a moldura do app: o que está aqui vale para todas as telas.
+export default function Layout() {
+  return (
+    <>
+      <StatusBar style="light" />
+      <Stack
+        screenOptions={{
+          headerStyle: { backgroundColor: cores.verde },
+          headerTintColor: '#FFFFFF',
+          contentStyle: { backgroundColor: cores.fundo },
+        }}
+      >
+        <Stack.Screen name="index" options={{ title: 'Avisos do Campus' }} />
+        <Stack.Screen name="aviso/[id]" options={{ title: 'Aviso' }} />
+      </Stack>
+    </>
+  )
+}

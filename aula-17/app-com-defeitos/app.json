@@ -1,0 +1,41 @@
+{
+  "expo": {
+    "name": "Avisos (treino)",
+    "slug": "avisos-treino",
+    "scheme": "avisostreino",
+    "version": "1.0.0",
+    "orientation": "default",
+    "userInterfaceStyle": "light",
+    "icon": "./assets/icone.png",
+    "android": {
+      "package": "com.exemplo.avisostreino",
+      "versionCode": 1,
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/icone-frente.png",
+        "backgroundColor": "#146754"
+      }
+    },
+    "plugins": [
+      "expo-router",
+      "expo-sqlite",
+      [
+        "expo-image-picker",
+        {
+          "cameraPermission": "O app usa a câmera para você fotografar o que está avisando.",
+          "photosPermission": false
+        }
+      ],
+      [
+        "expo-audio",
+        {
+          "microphonePermission": "O app usa o microfone para gravar o recado do seu aviso."
+        }
+      ],
+      "expo-video"
+    ],
+    "ios": {
+      "bundleIdentifier": "com.exemplo.avisostreino",
+      "buildNumber": "1"
+    }
+  }
+}
