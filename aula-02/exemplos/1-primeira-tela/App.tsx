@@ -1,10 +1,9 @@
 import { StyleSheet, Text, View } from 'react-native'
 import { SafeAreaProvider, SafeAreaView } from 'react-native-safe-area-context'
 
-// Exercício inicial: mude a frase dentro de Text e observe a tela.
+// Passo 1: mude a frase dentro de Text, salve e observe a tela.
 export default function App() {
   return (
-    // O provedor informa os limites da área segura ao app.
     <SafeAreaProvider>
       <SafeAreaView style={styles.tela}>
         <View style={styles.conteudo}>

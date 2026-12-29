@@ -3,7 +3,7 @@ import { Pressable, ScrollView, StyleSheet, Text, View } from 'react-native'
 import { SafeAreaProvider, SafeAreaView } from 'react-native-safe-area-context'
 import { StatusBar } from 'expo-status-bar'
 
-// As props descrevem o conteúdo que cada cartão recebe.
+// As props descrevem o que cada cartão recebe de quem o usa.
 type AvisoProps = {
   titulo: string
   local: string
@@ -11,28 +11,24 @@ type AvisoProps = {
 }
 
 function AvisoCard({ titulo, local, mensagem }: AvisoProps) {
-  // Cada cartão tem seu próprio estado. A leitura não é persistida.
+  // Cada cartão tem o seu próprio estado. Ele some quando o app é reiniciado.
   const [lido, setLido] = useState(false)
 
-  // O segundo estilo só se aplica quando o aviso está lido.
+  // O segundo estilo da lista só entra quando o aviso está lido.
   return (
     <View style={[styles.cartao, lido && styles.cartaoLido]}>
-      <Text style={styles.etiqueta}>{lido ? 'LIDO' : 'NOVO AVISO'}</Text>
+      <Text style={styles.situacao}>{lido ? 'Lido' : 'Novo'}</Text>
       <Text accessibilityRole="header" style={styles.tituloAviso}>{titulo}</Text>
       <Text style={styles.local}>{local}</Text>
       <Text style={styles.mensagem}>{mensagem}</Text>
 
-      {/* O evento alterna o estado usando o valor anterior. */}
+      {/* O toque troca o estado usando o valor anterior. */}
       <Pressable
         accessibilityRole="button"
         onPress={() => setLido((anterior) => !anterior)}
-        style={({ pressed }) => [
-          styles.botao,
-          lido && styles.botaoLido,
-          pressed && styles.pressionado,
-        ]}
+        style={({ pressed }) => [styles.botao, pressed && styles.botaoPressionado]}
       >
-        <Text style={[styles.textoBotao, lido && styles.textoBotaoLido]}>
+        <Text style={styles.textoBotao}>
           {lido ? 'Marcar como não lido' : 'Marcar como lido'}
         </Text>
       </Pressable>
@@ -43,18 +39,17 @@ function AvisoCard({ titulo, local, mensagem }: AvisoProps) {
 export default function App() {
   return (
     <SafeAreaProvider>
-      {/* A área segura evita regiões ocupadas pelo sistema. */}
+      {/* A área segura desvia da câmera e da barra do sistema. */}
       <SafeAreaView style={styles.tela}>
         <StatusBar style="dark" />
         <ScrollView contentContainerStyle={styles.conteudo}>
-          <Text style={styles.selo}>MURAL ACADÊMICO</Text>
           <Text accessibilityRole="header" style={styles.titulo}>Avisos do Campus</Text>
-          <Text style={styles.subtitulo}>Informações da turma em um só lugar.</Text>
+          <Text style={styles.subtitulo}>Turma de PDM</Text>
 
-          {/* Para o desafio, reutilize AvisoCard com outras props. */}
+          {/* No desafio, use AvisoCard de novo, com outras props. */}
           <AvisoCard
             titulo="Mudança de sala"
-            local="Hoje, 19h • Sala 204"
+            local="Hoje, 19h, sala 204"
             mensagem="A aula de PDM será no segundo andar."
           />
         </ScrollView>
@@ -63,44 +58,30 @@ export default function App() {
   )
 }
 
-// Os estilos ficam fora dos componentes e são reaproveitados.
 const styles = StyleSheet.create({
-  tela: { flex: 1, backgroundColor: '#F6F5EC' },
+  tela: { flex: 1, backgroundColor: '#E9EFEC' },
   conteudo: {
     width: '100%',
     maxWidth: 520,
     alignSelf: 'center',
     padding: 24,
-    paddingBottom: 32,
     gap: 12,
   },
-  selo: { color: '#146754', fontSize: 12, fontWeight: '700', letterSpacing: 2 },
   titulo: { color: '#162C2C', fontSize: 32, fontWeight: '700' },
-  subtitulo: { color: '#43605B', fontSize: 16, marginBottom: 12 },
-  cartao: {
-    backgroundColor: '#FFFFFF',
-    borderColor: '#BACFC4',
-    borderWidth: 1,
-    borderRadius: 18,
-    padding: 20,
-    gap: 10,
-  },
-  cartaoLido: { backgroundColor: '#DFEEE3' },
-  etiqueta: { color: '#146754', fontSize: 12, fontWeight: '700' },
+  subtitulo: { color: '#43605B', fontSize: 16 },
+  cartao: { backgroundColor: '#FFFFFF', borderRadius: 8, padding: 20, gap: 10 },
+  cartaoLido: { backgroundColor: '#CFE0D7' },
+  situacao: { color: '#43605B', fontSize: 14 },
   tituloAviso: { color: '#162C2C', fontSize: 22, fontWeight: '700' },
-  local: { color: '#146754', fontSize: 15, fontWeight: '700' },
+  local: { color: '#146754', fontSize: 16, fontWeight: '700' },
   mensagem: { color: '#43605B', fontSize: 16, lineHeight: 23 },
   botao: {
     backgroundColor: '#146754',
-    borderRadius: 12,
+    borderRadius: 8,
     minHeight: 48,
     justifyContent: 'center',
     alignItems: 'center',
-    padding: 12,
-    marginTop: 6,
   },
-  botaoLido: { backgroundColor: '#D7E8DE' },
-  pressionado: { opacity: 0.75 },
-  textoBotao: { color: '#FFFFFF', fontSize: 15, fontWeight: '700', textAlign: 'center' },
-  textoBotaoLido: { color: '#162C2C' },
+  botaoPressionado: { opacity: 0.6 },
+  textoBotao: { color: '#FFFFFF', fontSize: 16, fontWeight: '700' },
 })
