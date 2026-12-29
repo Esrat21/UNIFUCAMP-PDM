@@ -6,9 +6,9 @@ O que muda nos próximos aparelhos, o que vale a pena levar para um app e uma li
 
 | Arquivo | O que é |
 |---|---|
-| [revisao/lista_de_revisao.md](revisao/lista_de_revisao.md) | 24 questões para estudar |
-| [exemplos/tela-larga](exemplos/tela-larga) | A lista em duas colunas quando há espaço |
-| [apresentacao.pdf](apresentacao.pdf) | Slides da aula |
+| [Lista de revisão](materiais/lista_de_revisao.md) | 24 questões para estudar. Também em [PDF](materiais/lista_de_revisao.pdf), para imprimir |
+| [Tela larga](exemplos/tela-larga) | A lista em duas colunas quando há espaço |
+| [Slides](apresentacao.pdf) | Apresentação da aula, em PDF |
 
 ## Três perguntas para qualquer novidade
 
@@ -18,7 +18,7 @@ O que muda nos próximos aparelhos, o que vale a pena levar para um app e uma li
 
 ## Ver a lista em duas colunas
 
-O ponto de partida é o projeto da aula 17. Copie o conteúdo de `exemplos/tela-larga` por cima do seu projeto. Só `app/index.tsx` muda.
+O ponto de partida é o projeto da aula 16. Copie o conteúdo de `exemplos/tela-larga` por cima do seu projeto. Só `app/index.tsx` muda.
 
 ```bash
 npm install

@@ -86,4 +86,4 @@ Considere 4 bytes por pixel na memória e 1 MB como um milhão de bytes.
 
 ## Depois de responder
 
-Refaça no computador as questões 1 a 3, com o laboratório da aula 11. Para a 24, crie a tela em uma cópia do projeto da aula 17, com a tabela `itens`, e provoque a falha: escreva o nome da tabela errado de propósito e veja o que a tela mostra.
+Refaça no computador as questões 1 a 3, com o laboratório da aula 11. Para a 24, crie a tela em uma cópia do projeto da aula 16, com a tabela `itens`, e provoque a falha: escreva o nome da tabela errado de propósito e veja o que a tela mostra.
