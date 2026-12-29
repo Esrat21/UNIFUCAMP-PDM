@@ -7,12 +7,12 @@ Gerar o projeto iOS do Avisos do Campus, ler os arquivos dele e montar uma tabel
 | Arquivo | O que é |
 |---|---|
 | [Projeto pronto](projeto) | O app no fim da aula, em Expo e TypeScript |
-| [Etapas](exemplos) | O `app.json` de cada passo e o desafio resolvido |
+| [Etapas](exemplos) | O `app.json` de cada passo |
 | [Projeto iOS gerado](exemplos/projeto-ios-gerado) | Os arquivos lidos na aula, para quem está no Windows |
-| [Tabela em branco](exemplos/tabela/em-branco.md) e [preenchida](exemplos/tabela/preenchida.md) | Onde fica cada coisa no Android e no iOS |
+| [Tabela em branco](materiais/tabela_em_branco.md) | Para anotar onde fica cada coisa no Android e no iOS |
 | [Slides](apresentacao.pdf) | Apresentação da aula, em PDF |
 
-## Executar
+## Executar o app
 
 É preciso ter o Node.js 22 ou mais novo.
 
@@ -48,4 +48,3 @@ O ponto de partida é o projeto da aula 6. Copie o `app.json` da etapa por cima 
 |---|---|
 | `exemplos/1-gerar-ios` | a identidade do app no iOS. É o `app.json` do projeto pronto |
 | `exemplos/2-experimento` | cinco campos mudados, para achar o efeito nos dois sistemas. Depois do teste, volte ao anterior |
-| `exemplos/desafio-resolvido` | versão 1.1.0 e nenhuma frase em inglês no `Info.plist` |
