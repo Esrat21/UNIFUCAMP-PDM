@@ -1,0 +1,11 @@
+{
+  "expo": {
+    "name": "Avisos do Campus",
+    "slug": "avisos-campus",
+    "scheme": "avisoscampus",
+    "version": "1.0.0",
+    "orientation": "default",
+    "userInterfaceStyle": "light",
+    "plugins": ["expo-router"]
+  }
+}
