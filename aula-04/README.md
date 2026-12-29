@@ -7,10 +7,10 @@ O mural deixa de caber em um arquivo só. Cada assunto ganha o seu arquivo, e o 
 | Arquivo | O que é |
 |---|---|
 | [Projeto pronto](projeto) | O app no fim da aula, em Expo e TypeScript |
-| [Etapas](exemplos) | Os arquivos que mudam em cada passo e o desafio resolvido |
+| [Etapas](exemplos) | Os arquivos que mudam em cada passo |
 | [Slides](apresentacao.pdf) | Apresentação da aula, em PDF |
 
-## Executar o projeto
+## Executar o app
 
 É preciso ter o Node.js 22 ou mais novo.
 
@@ -59,7 +59,6 @@ O ponto de partida é o projeto da aula 03. Copie os arquivos da etapa por cima 
 | `exemplos/3-detalhe` | o toque no cartão abre o aviso; a marca de lido ainda se perde | |
 | `exemplos/4-contexto` | a mesma lista em todas as telas | |
 | `exemplos/5-novo` | o formulário em uma tela própria | `componentes/Formulario.tsx` |
-| `exemplos/desafio-resolvido` | tela Sobre, apagar aviso e título no cabeçalho | |
 
 ## Se aparecer "Welcome to Expo"
 
