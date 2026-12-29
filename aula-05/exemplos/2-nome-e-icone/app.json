@@ -1,0 +1,17 @@
+{
+  "expo": {
+    "name": "Avisos do Campus",
+    "slug": "avisos-campus",
+    "scheme": "avisoscampus",
+    "version": "1.0.0",
+    "orientation": "default",
+    "userInterfaceStyle": "light",
+    "icon": "./assets/icone.png",
+    "android": {
+      "package": "com.exemplo.avisoscampus",
+      "versionCode": 1,
+      "adaptiveIcon": { "foregroundImage": "./assets/icone-frente.png", "backgroundColor": "#146754" }
+    },
+    "plugins": ["expo-router"]
+  }
+}
