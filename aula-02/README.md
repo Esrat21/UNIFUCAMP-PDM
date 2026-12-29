@@ -6,13 +6,13 @@ Montar o mural Avisos do Campus, do primeiro texto na tela até o botão que mar
 
 | Arquivo | O que é |
 |---|---|
+| [Caderno da aula](Aula_02_Primeiro_app.ipynb) | Código, exercícios e desafio, com o app funcionando na página. Abre no Google Colab |
 | [Projeto pronto](projeto) | O app completo, em Expo e TypeScript |
-| [Etapas](exemplos) | O `App.tsx` de cada passo da aula e o desafio resolvido |
-| [Caderno da aula](Aula_02_Primeiro_app.ipynb) | As mesmas etapas com o app funcionando na página. Abre no Google Colab |
+| [Etapas](exemplos) | O `App.tsx` de cada passo da aula |
+| [Programa do caderno](laboratorio.py) | Monta e mostra o app na página |
 | [Slides](apresentacao.pdf) | Apresentação da aula, em PDF |
-| [laboratorio.py](laboratorio.py) | Usado pelo caderno para montar e mostrar o app |
 
-## Executar o projeto
+## Executar o app
 
 É preciso ter o Node.js 22 ou mais novo.
 
@@ -46,4 +46,3 @@ Copie o `App.tsx` da etapa por cima do `App.tsx` do seu projeto e salve.
 | `exemplos/3-cartao` | o cartão do aviso |
 | `exemplos/4-props` | o componente `AvisoCard`, que recebe os dados |
 | `exemplos/5-estado` | o botão que marca como lido |
-| `exemplos/desafio-resolvido` | dois avisos e a prioridade opcional |
