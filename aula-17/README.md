@@ -2,10 +2,15 @@
 
 Um plano de testes, um app com defeitos para treinar e os primeiros testes automáticos do Avisos do Campus.
 
+<img src="imagens/lista.png" width="240" alt="Lista de avisos do app de treino">
+
 | Arquivo | O que é |
 |---|---|
-| [app-com-defeitos](app-com-defeitos) | App de treino, com dez defeitos para achar usando |
-| [materiais](materiais) | Modelos do plano de testes, do relato, da ficha entre grupos e do relatório do trabalho |
+| [App com defeitos](app-com-defeitos) | App de treino, com dez defeitos para achar usando |
+| [Plano de testes](materiais/modelo_plano_de_testes.md) | O que testar, em cinco lugares |
+| [Relato de defeito](materiais/modelo_relato_de_defeito.md) | Como contar um defeito para outra pessoa repetir |
+| [Ficha de teste entre grupos](materiais/ficha_de_teste_entre_grupos.md) | Para testar o app de outro grupo |
+| [Slides](apresentacao.pdf) | Apresentação da aula, em PDF |
 
 ## Procurar os defeitos
 
@@ -31,7 +36,3 @@ Para testar com o servidor lento:
 ATRASO=3000 node servidor/servidor.mjs          # Linux
 $env:ATRASO=3000; node servidor/servidor.mjs    # Windows, PowerShell
 ```
-
-## Depois da aula
-
-Os slides, as respostas, o Avisos do Campus com testes e os exemplos de cada passo entram nesta pasta.
