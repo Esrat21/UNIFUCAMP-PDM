@@ -10,7 +10,7 @@ O Avisos do Campus deixa de pedir a localização, ganha uma tela que conta o qu
 | [Etapas](exemplos) | Os arquivos que mudam em cada passo |
 | [Laboratório](laboratorio) | Um programa que confere o prazo de 30 dias |
 | [Modelo do mapa de dados](materiais/modelo_mapa_de_dados.md) | Uma página para o app do seu grupo, com um exemplo preenchido |
-| [Slides](apresentacao.pdf) | Apresentação da aula, em PDF |
+| [Slides](https://docs.google.com/presentation/d/1sUnd-aZ6NfYW05nPQotl0Q7QBjPZumFVCPI3HEBX6kQ/edit) | Apresentação da aula, no Google Slides |
 
 O material explica o que a Lei Geral de Proteção de Dados diz e como isso vira código. É orientação de aula, e não parecer jurídico.
 

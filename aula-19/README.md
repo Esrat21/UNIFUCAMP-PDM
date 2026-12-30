@@ -8,7 +8,7 @@ O que muda nos próximos aparelhos, o que vale a pena levar para um app e uma li
 |---|---|
 | [Lista de revisão](materiais/lista_de_revisao.md) | 24 questões para estudar. Também em [PDF](materiais/lista_de_revisao.pdf), para imprimir |
 | [Tela larga](exemplos/tela-larga) | A lista em duas colunas quando há espaço |
-| [Slides](apresentacao.pdf) | Apresentação da aula, em PDF |
+| [Slides](https://docs.google.com/presentation/d/1AHfV1iJ1w9w4-kS9XyX55aOkAXQ3NOJYg5aQbhZPl1M/edit) | Apresentação da aula, no Google Slides |
 
 ## Três perguntas para qualquer novidade
 

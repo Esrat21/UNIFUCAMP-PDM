@@ -9,7 +9,7 @@ O aviso ganha uma foto, tirada na hora ou escolhida da galeria. Ela é reduzida,
 | [Projeto pronto](projeto) | O app no fim da aula, em Expo e TypeScript |
 | [Etapas](exemplos) | Os arquivos que mudam em cada passo |
 | [Código das fotos](projeto/dados/fotos.ts) | Fotografar, reduzir, guardar e apagar |
-| [Slides](apresentacao.pdf) | Apresentação da aula, em PDF |
+| [Slides](https://docs.google.com/presentation/d/1VpfuFNCMhOVqBiAjmtmrYCfEOGwxlyNIJXOrzb5JAQw/edit) | Apresentação da aula, no Google Slides |
 
 ## Executar o app
 

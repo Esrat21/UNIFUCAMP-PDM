@@ -9,7 +9,7 @@ O que acontece entre o toque na tela e a resposta, e o que um aplicativo precisa
 | [Projeto pronto](projeto) | O app Quando a rede falha, em Expo e TypeScript, com uma rede que você liga e desliga |
 | [Etapas](exemplos) | O `App.tsx` de cada passo |
 | [Exercícios](exercicios) | O ponto de partida dos exercícios 2 a 4 |
-| [Slides](apresentacao.pdf) | Apresentação da aula, em PDF |
+| [Slides](https://docs.google.com/presentation/d/1fMDf0qkraYvhLOUCSL8fnoDZ_vz0ms61D54SrBUwjLg/edit) | Apresentação da aula, no Google Slides |
 
 ## Executar o app
 

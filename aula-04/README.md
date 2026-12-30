@@ -8,7 +8,7 @@ O mural deixa de caber em um arquivo só. Cada assunto ganha o seu arquivo, e o 
 |---|---|
 | [Projeto pronto](projeto) | O app no fim da aula, em Expo e TypeScript |
 | [Etapas](exemplos) | Os arquivos que mudam em cada passo |
-| [Slides](apresentacao.pdf) | Apresentação da aula, em PDF |
+| [Slides](https://docs.google.com/presentation/d/1CUQ6xaKJ8meDX6O0VRD2DxyZR11qFHEaRr7L8fJfvb4/edit) | Apresentação da aula, no Google Slides |
 
 ## Executar o app
 

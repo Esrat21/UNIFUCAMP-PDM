@@ -11,7 +11,7 @@ As imagens são desenhadas a partir do código do app.
 | [Projeto pronto](projeto) | O app no fim da aula, em Expo e TypeScript |
 | [Etapas](exemplos) | Os arquivos que mudam em cada passo |
 | [Lista de diferenças](materiais/lista_de_diferencas.md) | Tabela para preencher em dupla |
-| [Slides](apresentacao.pdf) | Apresentação da aula, em PDF |
+| [Slides](https://docs.google.com/presentation/d/1F9Q19IDEYAa2r0Wg33zlu2385Xe00CFYiFFR2sqPG34/edit) | Apresentação da aula, no Google Slides |
 
 ## Executar o app
 

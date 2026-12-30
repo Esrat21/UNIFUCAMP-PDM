@@ -8,7 +8,7 @@ Compilar e instalar o Avisos do Campus em um Android, perguntar antes de descart
 |---|---|
 | [Projeto pronto](projeto) | O app no fim da aula, em Expo e TypeScript |
 | [Etapas](exemplos) | Os arquivos que mudam em cada passo |
-| [Slides](apresentacao.pdf) | Apresentação da aula, em PDF |
+| [Slides](https://docs.google.com/presentation/d/1R3Cfe5pvvIpNjn6Jbks9utZCkS5VkTwIdY8KL0n07Kg/edit) | Apresentação da aula, no Google Slides |
 
 ## Executar o app
 

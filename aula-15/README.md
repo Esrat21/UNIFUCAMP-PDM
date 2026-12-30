@@ -11,7 +11,7 @@ Você recebe um app que funciona e está cheio de falhas. A tarefa é achar cada
 | [App com falhas](projeto-com-falhas) | O app Recados da Secretaria e o servidor, do jeito que você recebe |
 | [Laboratório](laboratorio) | Os programas de terminal, que só falam com o seu computador |
 | [Ficha da caça](materiais/ficha_da_caca.md) | Para anotar cada falha, com a prova |
-| [Slides](apresentacao.pdf) | Apresentação da aula, em PDF |
+| [Slides](https://docs.google.com/presentation/d/1M2zIxH8kasIDT2XQXAxq_NDeN8AMZoRmi4jS65BzeMg/edit) | Apresentação da aula, no Google Slides |
 
 ## Ligar o servidor
 

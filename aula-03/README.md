@@ -8,7 +8,7 @@ O mural passa a mostrar uma lista de avisos, com busca e contagem, e ganha um fo
 |---|---|
 | [Projeto pronto](projeto) | O app no fim da aula, em Expo e TypeScript |
 | [Etapas](exemplos) | O `App.tsx` de cada passo |
-| [Slides](apresentacao.pdf) | Apresentação da aula, em PDF |
+| [Slides](https://docs.google.com/presentation/d/1xK49WJ-qz2O7yCSbiGGSdiW14dSxg6w4Qy_U7dd7xzM/edit) | Apresentação da aula, no Google Slides |
 
 ## Executar o app
 
