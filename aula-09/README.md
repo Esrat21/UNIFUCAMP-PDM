@@ -11,7 +11,7 @@ As imagens são desenhadas a partir do código do app.
 | [Projeto pronto](projeto) | O app no fim da aula, em Expo e TypeScript |
 | [Etapas](exemplos) | Os arquivos que mudam em cada passo |
 | [Laboratório](laboratorio) | Memória, disco e JSON no terminal, sem celular e sem instalar pacotes |
-| [Slides](apresentacao.pdf) | Apresentação da aula, em PDF |
+| [Slides](https://docs.google.com/presentation/d/19yOi7LtmY9C2fSTkqmYo4uyU_4mz1de_QSBO1qV1M7M/edit) | Apresentação da aula, no Google Slides |
 
 ## Laboratório
 

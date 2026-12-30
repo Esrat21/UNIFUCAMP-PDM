@@ -6,7 +6,7 @@ Dia de mostrar o app do grupo em um aparelho e responder sobre o código.
 
 | Arquivo | O que é |
 |---|---|
-| [Slides](apresentacao.pdf) | Apresentação da aula, em PDF |
+| [Slides](https://docs.google.com/presentation/d/1329WVeOqnTTLUjksuXoZEYBvpDrZQ5z60txSjpdMNOE/edit) | Apresentação da aula, no Google Slides |
 
 O que entregar está no enunciado do trabalho, que você recebeu do professor.
 

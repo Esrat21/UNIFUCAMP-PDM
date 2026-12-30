@@ -8,7 +8,7 @@ Montar o mural Avisos do Campus, do primeiro texto na tela até o botão que mar
 |---|---|
 | [Projeto pronto](projeto) | O app completo, em Expo e TypeScript |
 | [Etapas](exemplos) | O `App.tsx` de cada passo da aula |
-| [Slides](apresentacao.pdf) | Apresentação da aula, em PDF |
+| [Slides](https://docs.google.com/presentation/d/15WuwUSz3YytSPZj7vd0RoGqInYNF3qDjsW5c93y-IwA/edit) | Apresentação da aula, no Google Slides |
 
 ## Executar o app
 

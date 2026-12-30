@@ -10,7 +10,7 @@ Um plano de testes, um app com defeitos para treinar e os primeiros testes autom
 | [Plano de testes](materiais/modelo_plano_de_testes.md) | O que testar, em cinco lugares |
 | [Relato de defeito](materiais/modelo_relato_de_defeito.md) | Como contar um defeito para outra pessoa repetir |
 | [Ficha de teste entre grupos](materiais/ficha_de_teste_entre_grupos.md) | Para testar o app de outro grupo |
-| [Slides](apresentacao.pdf) | Apresentação da aula, em PDF |
+| [Slides](https://docs.google.com/presentation/d/1ot_CTszOuoq_T8bO4ltCzvYftrx7Fk2looHdBcDX63Y/edit) | Apresentação da aula, no Google Slides |
 
 ## Procurar os defeitos
 

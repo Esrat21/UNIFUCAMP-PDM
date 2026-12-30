@@ -10,7 +10,7 @@ O mural passa a ser o mesmo em todos os celulares, e continua funcionando quando
 | [Etapas](exemplos) | Os arquivos que mudam em cada passo |
 | [Laboratório](laboratorio) | Programa para conversar com o servidor pelo terminal |
 | [Servidor](projeto/servidor) | O servidor da aula, em um arquivo, sem pacotes |
-| [Slides](apresentacao.pdf) | Apresentação da aula, em PDF |
+| [Slides](https://docs.google.com/presentation/d/1J7xZ2pfIGBkbr_lZJQMmGs_nU0ZFC1nPNdhR2SHxbWI/edit) | Apresentação da aula, no Google Slides |
 
 ## Ligar o servidor
 

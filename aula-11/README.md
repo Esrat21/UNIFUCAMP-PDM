@@ -9,7 +9,7 @@ Guardar os avisos em um banco SQLite dentro do celular, com busca, filtro e uma 
 | [Projeto pronto](projeto) | O app no fim da aula, em Expo e TypeScript |
 | [Etapas](exemplos) | Os arquivos que mudam em cada passo |
 | [Laboratório](laboratorio) | Consultas SQL no computador, sem app e sem instalar pacotes |
-| [Slides](apresentacao.pdf) | Apresentação da aula, em PDF |
+| [Slides](https://docs.google.com/presentation/d/17fbaHIX33GcuZSWqDlv_Eb86Xhq2g3k65DMMDRtPjtA/edit) | Apresentação da aula, no Google Slides |
 
 ## Treinar SQL no computador
 

@@ -11,7 +11,7 @@ O aviso ganha um recado de voz, e o app, um vídeo de ajuda com legenda.
 | [Código da gravação](projeto/componentes/CampoVoz.tsx) | Gravar, com permissão e limite de 60 segundos |
 | [Código do tocador](projeto/componentes/TocadorDeVoz.tsx) | Ouvir, pausar e voltar ao começo |
 | [Tela de ajuda](projeto/app/ajuda.tsx) | O vídeo com legenda |
-| [Slides](apresentacao.pdf) | Apresentação da aula, em PDF |
+| [Slides](https://docs.google.com/presentation/d/195RXHQvy2nQrwhNiaq5DnXxKXgPSlX9M_FLdZhVO-TE/edit) | Apresentação da aula, no Google Slides |
 
 ## Executar o app
 

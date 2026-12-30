@@ -8,7 +8,7 @@ Gerar o projeto Android do Avisos do Campus, aprender a ler os arquivos dele e f
 |---|---|
 | [Projeto pronto](projeto) | O app no fim da aula, em Expo e TypeScript |
 | [Etapas](exemplos) | Os arquivos que mudam em cada passo |
-| [Slides](apresentacao.pdf) | Apresentação da aula, em PDF |
+| [Slides](https://docs.google.com/presentation/d/1BMWxDhzr47LGsttO8LpRl93PXctX5UHljJaX9cmi3gY/edit) | Apresentação da aula, no Google Slides |
 
 ## Executar o app
 

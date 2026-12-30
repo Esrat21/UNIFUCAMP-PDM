@@ -10,7 +10,7 @@ Gerar o projeto iOS do Avisos do Campus, ler os arquivos dele e montar uma tabel
 | [Etapas](exemplos) | O `app.json` de cada passo |
 | [Projeto iOS gerado](exemplos/projeto-ios-gerado) | Os arquivos lidos na aula, para quem está no Windows |
 | [Tabela em branco](materiais/tabela_em_branco.md) | Para anotar onde fica cada coisa no Android e no iOS |
-| [Slides](apresentacao.pdf) | Apresentação da aula, em PDF |
+| [Slides](https://docs.google.com/presentation/d/1oC3ucGnSxweQ6uIwVLYFYvVIyB6oT2AzgiL_kT6ACQ4/edit) | Apresentação da aula, no Google Slides |
 
 ## Executar o app
 
